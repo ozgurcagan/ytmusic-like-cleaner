@@ -1,0 +1,9 @@
+{
+  "name": "ytmusic-like-cleaner",
+  "version": "2.1.0",
+  "private": true,
+  "description": "Userscript that cleans your YouTube Music liked songs by script, keyword or artist.",
+  "scripts": { "test": "node --check ytmusic-like-cleaner.user.js && node test/simulated-page.test.js" },
+  "devDependencies": { "jsdom": "^24.0.0" },
+  "license": "MIT"
+}
